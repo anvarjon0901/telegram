@@ -1,0 +1,8 @@
+2026-02-03 22:11:46,991 - __main__ - INFO - ✅ Configuration validated
+2026-02-03 22:11:47,007 - database - INFO - Database initialized successfully
+2026-02-03 22:11:47,009 - __main__ - INFO - ✅ Database initialized
+2026-02-03 22:11:47,011 - __main__ - INFO - ✅ Bot created
+2026-02-03 22:11:47,011 - handlers.admin_handlers - INFO - ✅ Admin handlers registered successfully
+2026-02-03 22:11:47,012 - __main__ - INFO - ✅ Admin handlers registered
+2026-02-03 22:11:47,012 - handlers.user_handlers - INFO - ✅ User handlers registered successfully
+2026-02-03 22:11:47,013 - __main__ - INFO - ✅ User handlers registered
